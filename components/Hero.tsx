@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { site } from "@/app/site-config";
 
+// Google Business Profile (MAPS)
+const GOOGLE_REVIEWS_URL = "https://maps.app.goo.gl/oZyNsYmhv1BYe3zH6";
+
 export default function Hero() {
   return (
     <section id="top" className="relative bg-ink overflow-hidden">
@@ -54,7 +57,16 @@ export default function Hero() {
         </h1>
 
         <p className="mt-6 text-lg text-paper/90 max-w-lg [text-shadow:0_1px_6px_rgba(0,0,0,0.4)]">
-          Honest repairs, transparent pricing and quality workmanship you can trust.
+          <a
+            href={GOOGLE_REVIEWS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Rated 5.0 out of 5 by over 100 Sydney drivers on Google (opens in a new tab)"
+            className="underline decoration-paper/30 underline-offset-4 transition hover:decoration-paper focus-ring"
+          >
+            Rated <span className="font-medium text-[#d9b45a]">5.0 ★</span> by 100+ Sydney drivers
+          </a>{" "}
+          for honest repairs and transparent pricing.
         </p>
 
         <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
